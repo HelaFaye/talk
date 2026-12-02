@@ -73,5 +73,6 @@ This fork is a browser-based peer-to-peer group video/audio calling application 
 - Keep user-provided room identifiers and signaling data validated; do not log media, tokens, or private connection details.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `vasanthv/ahey`.
 
 Review the real parent/source of the WebRTC application and track WebRTC/browser API, signaling, and frontend dependencies independently. Do not infer NAT traversal or browser interoperability from compilation.
